@@ -10,7 +10,7 @@
 #                    🎬 ENTERPRISE STREAMING PLATFORM
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-[![Build Status](https://github.com/yourusername/flick/actions/workflows/deploy.yml/badge.svg)](https://github.com/yourusername/flick/actions)
+[![Build Status](https://github.com/yokesh-kumar-M/Flick/actions/workflows/deploy.yml/badge.svg)](https://github.com/yokesh-kumar-M/Flick/actions)
 [![Deployment Status](https://img.shields.io/badge/deployment-Render%20Blueprint-blue)](https://render.com/docs/blueprint-yaml)
 [![Python Version](https://img.shields.io/badge/python-3.11+-green)](https://www.python.org/)
 [![Django Version](https://img.shields.io/badge/Django-5.1-green)](https://www.djangoproject.com/)
@@ -282,6 +282,13 @@ vercel --prod
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
+
+## Related projects
+
+- [SprayMaster](https://github.com/yokesh-kumar-M/SprayMaster) — multi-protocol password sprayer.
+- [PIIcasso](https://github.com/yokesh-kumar-M/Piicasso) — PII intelligence + adversarial wordlist platform.
+- [Online-Compiler](https://github.com/yokesh-kumar-M/Online_compiler) — Django + FastAPI multi-language sandbox (sibling microservices architecture).
+- [E-Commerce / ShopNest](https://github.com/yokesh-kumar-M/Ecommerce) — Django + Next.js full-stack production-grade reference.
 
 ## Acknowledgments
 
